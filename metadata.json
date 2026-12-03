@@ -1,0 +1,8 @@
+{
+  "name": "EVENT PRO",
+  "description": "EVENT PRO — Organisation d'événements professionnels, mariages, galas et réservations en ligne à Casablanca, Maroc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
